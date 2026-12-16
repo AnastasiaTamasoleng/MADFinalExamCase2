@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Student"
+            android:textSize="22sp"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/bg_header"
+            android:padding="18dp"
+            android:layout_marginBottom="14dp"
+            android:textStyle="bold" />
+        <TextView android:id="@+id/tvWarning"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="WARNING: You have no consultation record this semester. Please add one!"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/bg_warning"
+            android:layout_marginBottom="10dp"
+            android:padding="12dp"
+            android:visibility="gone" />
+        <EditText android:id="@+id/etTopic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Consultation topic"
+            android:inputType="text" />
+        <EditText android:id="@+id/etDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Description"
+            android:inputType="textMultiLine" />
+        <Button android:id="@+id/btnAdd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Submit consultation"
+            android:layout_marginTop="6dp" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="My consultations (tap to read feedback)"
+            android:textStyle="bold" />
+        <ListView
+            android:divider="@android:color/transparent"
+            android:dividerHeight="8dp"
+            android:layout_marginVertical="8dp" android:id="@+id/lvConsultations"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+        <Button android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Logout"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_button_outline"
+            android:textColor="@color/ui_primary" />
+    </LinearLayout>
+</FrameLayout>

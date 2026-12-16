@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Consultation Detail"
+            android:textSize="22sp"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/bg_header"
+            android:padding="18dp"
+            android:layout_marginBottom="14dp"
+            android:textStyle="bold" />
+        <TextView android:id="@+id/tvDetail"
+            android:background="@drawable/bg_card"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp" />
+        <EditText android:id="@+id/etFeedback"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Write feedback"
+            android:inputType="textMultiLine" />
+        <Button android:id="@+id/btnApprove"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Approve"
+            android:layout_marginTop="6dp" />
+        <Button android:id="@+id/btnReject"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reject"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_button_red" />
+        <Button android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_button_outline"
+            android:textColor="@color/ui_primary" />
+    </LinearLayout>
+</ScrollView>
